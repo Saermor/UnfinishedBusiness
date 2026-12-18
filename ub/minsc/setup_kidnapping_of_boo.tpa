@@ -46,7 +46,7 @@ BEGIN
 
   ACTION_IF ENGINE_IS "bg2ee" BEGIN COPY ~%MOD_FOLDER%/Minsc/itemsEE~ ~Override~ END /* Kulyok v25 */
 
-  COPY ~%MOD_FOLDER%/Minsc/Items/wwblet.spl~  ~Override/wwblet.spl~  SAY NAME1 ~Boolets~ SAY NAME2 ~Boolets~ /*No need to translate*/
+  COPY ~%MOD_FOLDER%/Minsc/Items/wwblet.spl~  ~Override/wwblet.spl~  SAY NAME1 @11 SAY NAME2 @11 /*No need to translate*/
   COPY ~%MOD_FOLDER%/Minsc/Items/wwboo.spl~   ~Override/wwboo.spl~
        ~%MOD_FOLDER%/Minsc/Items/wwfboo.spl~  ~Override/wwfboo.spl~
        ~%MOD_FOLDER%/Minsc/Items/wwnoboo.spl~ ~Override/wwnoboo.spl~ SAY ~0x08~ @12  SAY ~0x50~ @12
